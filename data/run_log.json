@@ -3,7 +3,7 @@
     "cron": "17 2 * * *",
     "cron_timezone": "UTC",
     "planned_local": "北京时间 10:17（= UTC 02:17 = 东京 11:17）",
-    "note": "时点由 UTC 00:15 调整为 02:17（避开刻钟/整点拥挤）；GitHub Actions 免费调度无法保证严格准点，延迟数分钟乃至更久均属可能，不承诺 SLA"
+    "note": "时点由 UTC 00:15 调整为 02:17（尝试避开拥挤，实测未改善延迟，见 verification/run_reliability.md）；GitHub Actions 免费调度无法保证严格准点，实测延迟可达数小时，不承诺 SLA"
   },
   "note": "仅记录脚本真实发生的执行；script_started/snapshot_generated 恒为 true。workflow 解析失败等‘脚本未启动’记录见 verification/github_actions_runs.json。定时延迟仅对 scheduled 计算，手动运行不计入。",
   "runs": [
@@ -160,6 +160,25 @@
       "delay_minutes": 485.7,
       "delay_note": "定时运行：按当天 UTC 02:17 计划触发时间计算实际延迟",
       "duration_seconds": 6.5,
+      "status": "ok",
+      "macro_state": "insufficient",
+      "failed_sources": [],
+      "failed_indicators": [],
+      "trigger": "scheduled"
+    },
+    {
+      "run_id": "46251794672",
+      "trigger_type": "scheduled",
+      "started_at": "2026-11-29T10:20:16+00:00",
+      "completed_at": "2026-11-29T10:20:22+00:00",
+      "conclusion": "ok",
+      "script_started": true,
+      "snapshot_generated": true,
+      "commit_sha": "da436a8bd1cf6642dc24fb75509dbd53223a37c1",
+      "planned_utc": "2026-11-29T02:17:00+00:00",
+      "delay_minutes": 483.3,
+      "delay_note": "定时运行：按当天 UTC 02:17 计划触发时间计算实际延迟",
+      "duration_seconds": 5.6,
       "status": "ok",
       "macro_state": "insufficient",
       "failed_sources": [],
