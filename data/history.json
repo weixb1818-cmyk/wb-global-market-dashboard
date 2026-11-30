@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-29T19:20:22+09:00",
+  "updated_at": "2026-11-30T20:32:15+09:00",
   "series": {
     "dxy": [
       {
@@ -26,6 +26,11 @@
       {
         "date": "2026-11-27",
         "value": 104.035,
+        "source": "CNBC:.DXY"
+      },
+      {
+        "date": "2026-11-30",
+        "value": 104.305,
         "source": "CNBC:.DXY"
       }
     ],
@@ -18077,6 +18082,11 @@
         "date": "2026-11-28",
         "value": 3650.0,
         "source": "CNBC:@GC.1"
+      },
+      {
+        "date": "2026-11-30",
+        "value": 3658.3,
+        "source": "CNBC:@GC.1"
       }
     ],
     "wti": [
@@ -18109,6 +18119,11 @@
         "date": "2026-11-28",
         "value": 83.33,
         "source": "CNBC:@CL.1"
+      },
+      {
+        "date": "2026-11-30",
+        "value": 83.5,
+        "source": "CNBC:@CL.1"
       }
     ],
     "copper": [
@@ -18140,6 +18155,11 @@
       {
         "date": "2026-11-28",
         "value": 5.516,
+        "source": "CNBC:@HG.1"
+      },
+      {
+        "date": "2026-11-30",
+        "value": 5.5115,
         "source": "CNBC:@HG.1"
       }
     ],
@@ -18178,6 +18198,11 @@
         "date": "2026-11-29",
         "value": 58287.7,
         "source": "CNBC:BTC="
+      },
+      {
+        "date": "2026-11-30",
+        "value": 59616.82,
+        "source": "CNBC:BTC="
       }
     ],
     "eth": [
@@ -18214,6 +18239,11 @@
       {
         "date": "2026-11-29",
         "value": 1605.11,
+        "source": "CNBC:ETH="
+      },
+      {
+        "date": "2026-11-30",
+        "value": 1660.76,
         "source": "CNBC:ETH="
       }
     ],
@@ -18382,6 +18412,11 @@
         "date": "2026-11-29",
         "value": 159.55539624,
         "source": "currency-api/jsDelivr"
+      },
+      {
+        "date": "2026-11-30",
+        "value": 159.67150868,
+        "source": "currency-api/jsDelivr"
       }
     ],
     "usdcnh": [
@@ -18548,6 +18583,11 @@
       {
         "date": "2026-11-29",
         "value": 6.65520037,
+        "source": "currency-api/jsDelivr"
+      },
+      {
+        "date": "2026-11-30",
+        "value": 6.65502623,
         "source": "currency-api/jsDelivr"
       }
     ]
