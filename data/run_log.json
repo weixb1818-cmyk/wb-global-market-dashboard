@@ -203,6 +203,25 @@
       "failed_sources": [],
       "failed_indicators": [],
       "trigger": "scheduled"
+    },
+    {
+      "run_id": "46723705888",
+      "trigger_type": "scheduled",
+      "started_at": "2026-12-01T19:12:57+00:00",
+      "completed_at": "2026-12-01T19:13:03+00:00",
+      "conclusion": "ok",
+      "script_started": true,
+      "snapshot_generated": true,
+      "commit_sha": "39698ef646be6fa2e5939d48556c34c805914fb8",
+      "planned_utc": "2026-12-01T02:17:00+00:00",
+      "delay_minutes": 1016.0,
+      "delay_note": "定时运行：按当天 UTC 02:17 计划触发时间计算实际延迟",
+      "duration_seconds": 6.2,
+      "status": "ok",
+      "macro_state": "insufficient",
+      "failed_sources": [],
+      "failed_indicators": [],
+      "trigger": "scheduled"
     }
   ]
 }
