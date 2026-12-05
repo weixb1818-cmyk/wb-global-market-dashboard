@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-04T12:09:03+09:00",
+  "updated_at": "2026-12-05T19:39:42+09:00",
   "series": {
     "dxy": [
       {
@@ -47,14 +47,14 @@
         "date": "2026-12-03",
         "value": 105.094,
         "source": "CNBC:.DXY"
+      },
+      {
+        "date": "2026-12-04",
+        "value": 104.945,
+        "source": "CNBC:.DXY"
       }
     ],
     "us2y": [
-      {
-        "date": "2025-04-28",
-        "value": 3.67,
-        "source": "FRED:DGS2"
-      },
       {
         "date": "2025-04-29",
         "value": 3.65,
@@ -2049,14 +2049,14 @@
         "date": "2026-12-02",
         "value": 4.86,
         "source": "FRED:DGS2"
+      },
+      {
+        "date": "2026-12-03",
+        "value": 4.86,
+        "source": "FRED:DGS2"
       }
     ],
     "us10y": [
-      {
-        "date": "2025-04-28",
-        "value": 4.23,
-        "source": "FRED:DGS10"
-      },
       {
         "date": "2025-04-29",
         "value": 4.19,
@@ -4051,14 +4051,14 @@
         "date": "2026-12-02",
         "value": 5.07,
         "source": "FRED:DGS10"
+      },
+      {
+        "date": "2026-12-03",
+        "value": 5.08,
+        "source": "FRED:DGS10"
       }
     ],
     "us10y_real": [
-      {
-        "date": "2025-04-28",
-        "value": 1.98,
-        "source": "FRED:DFII10"
-      },
       {
         "date": "2025-04-29",
         "value": 1.96,
@@ -6053,14 +6053,14 @@
         "date": "2026-12-02",
         "value": 2.91,
         "source": "FRED:DFII10"
+      },
+      {
+        "date": "2026-12-03",
+        "value": 2.95,
+        "source": "FRED:DFII10"
       }
     ],
     "t10y2y": [
-      {
-        "date": "2025-04-29",
-        "value": 0.54,
-        "source": "FRED:T10Y2Y"
-      },
       {
         "date": "2025-04-30",
         "value": 0.57,
@@ -8055,14 +8055,14 @@
         "date": "2026-12-03",
         "value": 0.22,
         "source": "FRED:T10Y2Y"
+      },
+      {
+        "date": "2026-12-04",
+        "value": 0.22,
+        "source": "FRED:T10Y2Y"
       }
     ],
     "t10y3m": [
-      {
-        "date": "2025-04-29",
-        "value": -0.12,
-        "source": "FRED:T10Y3M"
-      },
       {
         "date": "2025-04-30",
         "value": -0.14,
@@ -10057,14 +10057,14 @@
         "date": "2026-12-03",
         "value": 0.74,
         "source": "FRED:T10Y3M"
+      },
+      {
+        "date": "2026-12-04",
+        "value": 0.67,
+        "source": "FRED:T10Y3M"
       }
     ],
     "vix": [
-      {
-        "date": "2025-05-19",
-        "value": 18.14,
-        "source": "FRED:VIXCLS"
-      },
       {
         "date": "2025-05-20",
         "value": 18.09,
@@ -12059,14 +12059,14 @@
         "date": "2026-12-02",
         "value": 18.38,
         "source": "FRED:VIXCLS"
+      },
+      {
+        "date": "2026-12-03",
+        "value": 18.46,
+        "source": "FRED:VIXCLS"
       }
     ],
     "hy_oas": [
-      {
-        "date": "2025-05-28",
-        "value": 3.23,
-        "source": "FRED:BAMLH0A0HYM2"
-      },
       {
         "date": "2025-05-29",
         "value": 3.22,
@@ -14061,14 +14061,14 @@
         "date": "2026-12-02",
         "value": 3.48,
         "source": "FRED:BAMLH0A0HYM2"
+      },
+      {
+        "date": "2026-12-03",
+        "value": 3.48,
+        "source": "FRED:BAMLH0A0HYM2"
       }
     ],
     "sp500": [
-      {
-        "date": "2025-05-02",
-        "value": 5686.67,
-        "source": "FRED:SP500"
-      },
       {
         "date": "2025-05-05",
         "value": 5650.38,
@@ -16062,15 +16062,15 @@
       {
         "date": "2026-12-03",
         "value": 7405.98,
+        "source": "FRED:SP500"
+      },
+      {
+        "date": "2026-12-04",
+        "value": 7297.07,
         "source": "CNBC:.SPX"
       }
     ],
     "nasdaq100": [
-      {
-        "date": "2025-05-02",
-        "value": 20102.61,
-        "source": "FRED:NASDAQ100"
-      },
       {
         "date": "2025-05-05",
         "value": 19967.94,
@@ -18063,7 +18063,12 @@
       },
       {
         "date": "2026-12-03",
-        "value": 27610.993,
+        "value": 27610.99,
+        "source": "FRED:NASDAQ100"
+      },
+      {
+        "date": "2026-12-04",
+        "value": 26895.387,
         "source": "CNBC:.NDX"
       }
     ],
@@ -18117,6 +18122,11 @@
         "date": "2026-12-03",
         "value": 3726.5,
         "source": "CNBC:@GC.1"
+      },
+      {
+        "date": "2026-12-05",
+        "value": 3820.1,
+        "source": "CNBC:@GC.1"
       }
     ],
     "wti": [
@@ -18169,6 +18179,11 @@
         "date": "2026-12-03",
         "value": 83.69,
         "source": "CNBC:@CL.1"
+      },
+      {
+        "date": "2026-12-05",
+        "value": 83.07,
+        "source": "CNBC:@CL.1"
       }
     ],
     "copper": [
@@ -18220,6 +18235,11 @@
       {
         "date": "2026-12-03",
         "value": 5.5985,
+        "source": "CNBC:@HG.1"
+      },
+      {
+        "date": "2026-12-05",
+        "value": 5.6765,
         "source": "CNBC:@HG.1"
       }
     ],
@@ -18278,6 +18298,11 @@
         "date": "2026-12-03",
         "value": 52263.4,
         "source": "CNBC:BTC="
+      },
+      {
+        "date": "2026-12-05",
+        "value": 44651.55,
+        "source": "CNBC:BTC="
       }
     ],
     "eth": [
@@ -18334,6 +18359,11 @@
       {
         "date": "2026-12-03",
         "value": 1594.05,
+        "source": "CNBC:ETH="
+      },
+      {
+        "date": "2026-12-05",
+        "value": 1411.3,
         "source": "CNBC:ETH="
       }
     ],
@@ -18522,6 +18552,11 @@
         "date": "2026-12-04",
         "value": 160.8930344,
         "source": "currency-api/jsDelivr"
+      },
+      {
+        "date": "2026-12-05",
+        "value": 160.72987761,
+        "source": "currency-api/jsDelivr"
       }
     ],
     "usdcnh": [
@@ -18708,6 +18743,11 @@
       {
         "date": "2026-12-04",
         "value": 6.66027702,
+        "source": "currency-api/jsDelivr"
+      },
+      {
+        "date": "2026-12-05",
+        "value": 6.66784295,
         "source": "currency-api/jsDelivr"
       }
     ]
