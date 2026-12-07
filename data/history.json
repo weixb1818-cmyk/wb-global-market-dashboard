@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-06T19:19:52+09:00",
+  "updated_at": "2026-12-07T20:30:12+09:00",
   "series": {
     "dxy": [
       {
@@ -51,6 +51,11 @@
       {
         "date": "2026-12-04",
         "value": 104.945,
+        "source": "CNBC:.DXY"
+      },
+      {
+        "date": "2026-12-07",
+        "value": 104.582,
         "source": "CNBC:.DXY"
       }
     ],
@@ -14070,11 +14075,6 @@
     ],
     "sp500": [
       {
-        "date": "2025-05-05",
-        "value": 5650.38,
-        "source": "FRED:SP500"
-      },
-      {
         "date": "2025-05-06",
         "value": 5606.91,
         "source": "FRED:SP500"
@@ -16066,6 +16066,11 @@
       },
       {
         "date": "2026-12-04",
+        "value": 7297.07,
+        "source": "CNBC:.SPX"
+      },
+      {
+        "date": "2026-12-05",
         "value": 7297.07,
         "source": "CNBC:.SPX"
       }
@@ -18127,6 +18132,11 @@
         "date": "2026-12-05",
         "value": 3820.1,
         "source": "CNBC:@GC.1"
+      },
+      {
+        "date": "2026-12-07",
+        "value": 3794.7,
+        "source": "CNBC:@GC.1"
       }
     ],
     "wti": [
@@ -18184,6 +18194,11 @@
         "date": "2026-12-05",
         "value": 83.07,
         "source": "CNBC:@CL.1"
+      },
+      {
+        "date": "2026-12-07",
+        "value": 83.63,
+        "source": "CNBC:@CL.1"
       }
     ],
     "copper": [
@@ -18240,6 +18255,11 @@
       {
         "date": "2026-12-05",
         "value": 5.6765,
+        "source": "CNBC:@HG.1"
+      },
+      {
+        "date": "2026-12-07",
+        "value": 5.6025,
         "source": "CNBC:@HG.1"
       }
     ],
@@ -18308,6 +18328,11 @@
         "date": "2026-12-06",
         "value": 44967.25,
         "source": "CNBC:BTC="
+      },
+      {
+        "date": "2026-12-07",
+        "value": 47715.73,
+        "source": "CNBC:BTC="
       }
     ],
     "eth": [
@@ -18374,6 +18399,11 @@
       {
         "date": "2026-12-06",
         "value": 1413.29,
+        "source": "CNBC:ETH="
+      },
+      {
+        "date": "2026-12-07",
+        "value": 1481.42,
         "source": "CNBC:ETH="
       }
     ],
@@ -18572,6 +18602,11 @@
         "date": "2026-12-06",
         "value": 160.69500158,
         "source": "currency-api/jsDelivr"
+      },
+      {
+        "date": "2026-12-07",
+        "value": 160.69147213,
+        "source": "currency-api/jsDelivr"
       }
     ],
     "usdcnh": [
@@ -18768,6 +18803,11 @@
       {
         "date": "2026-12-06",
         "value": 6.67899994,
+        "source": "currency-api/jsDelivr"
+      },
+      {
+        "date": "2026-12-07",
+        "value": 6.66669937,
         "source": "currency-api/jsDelivr"
       }
     ]
