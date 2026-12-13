@@ -3,7 +3,7 @@
     {
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-      "fetched_at_utc": "2026-12-12T16:52:21+00:00",
+      "fetched_at_utc": "2026-12-13T15:57:19+00:00",
       "http_status": 200,
       "sha256": "01cdeddfa56a61f7853c02ad9d6ce2b33fb86536b65dc2027cfe264babba7983",
       "bytes": 209880,
@@ -13,7 +13,7 @@
     {
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-      "fetched_at_utc": "2026-12-12T16:52:32+00:00",
+      "fetched_at_utc": "2026-12-13T15:57:29+00:00",
       "http_status": 200,
       "sha256": "0df617f5e294491e0570275225e84ae67447dae5661ea7b314b04875ba85b2b7",
       "bytes": 269707,
@@ -23,7 +23,7 @@
     {
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
-      "fetched_at_utc": "2026-12-12T16:52:40+00:00",
+      "fetched_at_utc": "2026-12-13T15:57:39+00:00",
       "http_status": 200,
       "sha256": "29e4e3690bd78118e9736aaa1e91f02304d469468aab9290b17a6d6c9481cc52",
       "bytes": 99887,
@@ -33,7 +33,7 @@
     {
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y",
-      "fetched_at_utc": "2026-12-12T16:52:50+00:00",
+      "fetched_at_utc": "2026-12-13T15:57:49+00:00",
       "http_status": 200,
       "sha256": "46dc9e64452518e6c794d49786c5c5c66f0e61ff8e11351c77dde3d365e08264",
       "bytes": 210797,
@@ -43,7 +43,7 @@
     {
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M",
-      "fetched_at_utc": "2026-12-12T16:52:58+00:00",
+      "fetched_at_utc": "2026-12-13T15:57:58+00:00",
       "http_status": 200,
       "sha256": "9493af461ccbc9d1cd5982af602227452f5ce2ad083ac52f00be1fc11878abf2",
       "bytes": 186905,
@@ -53,7 +53,7 @@
     {
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-      "fetched_at_utc": "2026-12-12T16:53:09+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:07+00:00",
       "http_status": 200,
       "sha256": "5410fe41200f1e95dbdf871ac74ea311220a30fa78821837257399fca19aa55a",
       "bytes": 162292,
@@ -63,7 +63,7 @@
     {
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "fetched_at_utc": "2026-12-12T16:53:18+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:17+00:00",
       "http_status": 200,
       "sha256": "c4652bbcdd5b3654dc7a0b4f387e9e19ba8fa94c6229f13cc78a085cd18e4d0d",
       "bytes": 12702,
@@ -73,7 +73,7 @@
     {
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-      "fetched_at_utc": "2026-12-12T16:53:26+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:28+00:00",
       "http_status": 200,
       "sha256": "cd00d7ea62e190702b45c006879e56c77e4aa45378a2b1f4c07a3b3034bd8afa",
       "bytes": 48941,
@@ -83,7 +83,7 @@
     {
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQ100",
-      "fetched_at_utc": "2026-12-12T16:53:36+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:38+00:00",
       "http_status": 200,
       "sha256": "76d4e5ae1f0235ab56123e72df07365fc64b78dce482678361d25fe6bf495e8a",
       "bytes": 209322,
@@ -93,7 +93,7 @@
     {
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
       "sha256": "8dbf3d3e002bf5fe1c33b7aeb2130ac8cd6e9a4bcb75b76fbae0bd81760608f8",
       "bytes": 187431,
@@ -103,47 +103,17 @@
     {
       "source": "CNBC",
       "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=.DXY%7C.SPX%7C.NDX%7C%40GC.1%7C%40CL.1%7C%40HG.1%7CBTC%3D%7CETH%3D&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
-      "sha256": "6d886406d7b09f774ba43a236e0f238c8ab0dc1a3d32a00d87c87d8e512f1e30",
-      "bytes": 6962,
-      "redistributable": false,
-      "raw_ref": null
-    },
-    {
-      "source": "currency-api",
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-08/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
-      "http_status": 200,
-      "sha256": "ba760b260ed160e31de469e36e8effb3d5cc57b761ba4ee0d54154561116d0fb",
-      "bytes": 6135,
-      "redistributable": false,
-      "raw_ref": null
-    },
-    {
-      "source": "currency-api",
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-11/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
-      "http_status": 200,
-      "sha256": "91192d6f4dfea508d0365608215aa04030a526ff2c5ed5f0160b110127b8b77d",
-      "bytes": 6125,
-      "redistributable": false,
-      "raw_ref": null
-    },
-    {
-      "source": "currency-api",
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-09/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
-      "http_status": 200,
-      "sha256": "8643058efd4c3c73c6b5bc3e59262696d1422ad6e4034268d302f5e48c12219f",
-      "bytes": 6129,
+      "sha256": "5737d2a7740f843bb9eae889766d38f41d188cda85d7a8a3c3c18f89982601bf",
+      "bytes": 6913,
       "redistributable": false,
       "raw_ref": null
     },
     {
       "source": "currency-api",
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-12/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
       "sha256": "88f6d7d11bfa7d255127d5eb20217d8b36e0ed391a91150648f706d4f901bc6d",
       "bytes": 6143,
@@ -153,7 +123,7 @@
     {
       "source": "currency-api",
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-07/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
       "sha256": "3ba199950d5979bed803186415e1febdade21cf9b8aa510454e3760602d0d42f",
       "bytes": 6155,
@@ -162,8 +132,28 @@
     },
     {
       "source": "currency-api",
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-11/v1/currencies/usd.min.json",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
+      "http_status": 200,
+      "sha256": "91192d6f4dfea508d0365608215aa04030a526ff2c5ed5f0160b110127b8b77d",
+      "bytes": 6125,
+      "redistributable": false,
+      "raw_ref": null
+    },
+    {
+      "source": "currency-api",
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-09/v1/currencies/usd.min.json",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
+      "http_status": 200,
+      "sha256": "8643058efd4c3c73c6b5bc3e59262696d1422ad6e4034268d302f5e48c12219f",
+      "bytes": 6129,
+      "redistributable": false,
+      "raw_ref": null
+    },
+    {
+      "source": "currency-api",
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-10/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
       "sha256": "5171dbb76dacff152e001b39f2a8b31ac4d9fe05d2c48287b778c1d65ae3c90e",
       "bytes": 6156,
@@ -172,8 +162,28 @@
     },
     {
       "source": "currency-api",
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-13/v1/currencies/usd.min.json",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
+      "http_status": 200,
+      "sha256": "1b98d974c3155a5d4b492848772d713e272c9f2034c039185da1a801129d18c0",
+      "bytes": 6125,
+      "redistributable": false,
+      "raw_ref": null
+    },
+    {
+      "source": "currency-api",
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-08/v1/currencies/usd.min.json",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
+      "http_status": 200,
+      "sha256": "ba760b260ed160e31de469e36e8effb3d5cc57b761ba4ee0d54154561116d0fb",
+      "bytes": 6135,
+      "redistributable": false,
+      "raw_ref": null
+    },
+    {
+      "source": "currency-api",
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-06/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
       "sha256": "c16b46630738f1ef1c6c33cf65c9663aa53eaa829129610d221838ad0cf42e46",
       "bytes": 6168,
@@ -183,7 +193,7 @@
     {
       "source": "currency-api",
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-05/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
       "sha256": "af3519c03295d400f81bb7925021cd92e0465b373207c18d82aaa42ef28edef0",
       "bytes": 6142,
@@ -193,7 +203,7 @@
     {
       "source": "currency-api",
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-04/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
       "sha256": "d789a2b940f1122c9a4e68c57514a3a2259c494a866ad8686981a1b51bb7ca93",
       "bytes": 6129,
@@ -202,18 +212,8 @@
     },
     {
       "source": "currency-api",
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-28/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
-      "http_status": 200,
-      "sha256": "0925c117a6a8ff4f8f3c754b1cc2c496f196a0b47dee883207d1b7698f351d5e",
-      "bytes": 6133,
-      "redistributable": false,
-      "raw_ref": null
-    },
-    {
-      "source": "currency-api",
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-29/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
       "sha256": "1ed327656ea9f1190c6731824b079750e81ecf1aed1a7e6c4fec49f3b30b124f",
       "bytes": 6132,
@@ -222,8 +222,18 @@
     },
     {
       "source": "currency-api",
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-28/v1/currencies/usd.min.json",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
+      "http_status": 200,
+      "sha256": "0925c117a6a8ff4f8f3c754b1cc2c496f196a0b47dee883207d1b7698f351d5e",
+      "bytes": 6133,
+      "redistributable": false,
+      "raw_ref": null
+    },
+    {
+      "source": "currency-api",
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-30/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
       "sha256": "2dc2860b78c86bc8c52b117ae87cb9385c9604a529de07fcdc23fbd02ec878bc",
       "bytes": 6137,
@@ -233,7 +243,7 @@
     {
       "source": "currency-api",
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-02/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
       "sha256": "875c967ae27a1b49bccef2712afe106fe92b2540bfed6c709eef2a62d5fa9fa6",
       "bytes": 6134,
@@ -242,18 +252,18 @@
     },
     {
       "source": "currency-api",
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-27/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-01/v1/currencies/usd.min.json",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
-      "sha256": "0a5c4a0b2e13194ca04352adfce8209896ffdd4b56da4b25684a7930fc510e9c",
-      "bytes": 6154,
+      "sha256": "982d08582b241886e4e190558024c1fd8a0b516d1be376b9a925b38114b4e45b",
+      "bytes": 6137,
       "redistributable": false,
       "raw_ref": null
     },
     {
       "source": "currency-api",
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-26/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
       "sha256": "941e169ff26cbb62cf80c7dff2bb302edecdd2c4b4649bffeaa6ad5f5d004c12",
       "bytes": 6132,
@@ -262,18 +272,18 @@
     },
     {
       "source": "currency-api",
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-25/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-27/v1/currencies/usd.min.json",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
-      "sha256": "60901fb17259903b7afbcd8441a17625f988ba4eff40077d0b181eeb99fccabc",
-      "bytes": 6160,
+      "sha256": "0a5c4a0b2e13194ca04352adfce8209896ffdd4b56da4b25684a7930fc510e9c",
+      "bytes": 6154,
       "redistributable": false,
       "raw_ref": null
     },
     {
       "source": "currency-api",
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-24/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
       "sha256": "0bb0d88f56c44bdb7321feedd065f24fe74324a43aaf5e6ee968806cf37ca24a",
       "bytes": 6131,
@@ -283,7 +293,7 @@
     {
       "source": "currency-api",
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-22/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
       "sha256": "659a81a1ad3113552244d2a9b0427c8295a9a7a208bff434f511973bf50e331a",
       "bytes": 6150,
@@ -292,18 +302,18 @@
     },
     {
       "source": "currency-api",
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-23/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-25/v1/currencies/usd.min.json",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
-      "sha256": "39313f4f56f2cec337e034b702db2727d193b05608fed3a8e83bd24e4a277960",
-      "bytes": 6142,
+      "sha256": "60901fb17259903b7afbcd8441a17625f988ba4eff40077d0b181eeb99fccabc",
+      "bytes": 6160,
       "redistributable": false,
       "raw_ref": null
     },
     {
       "source": "currency-api",
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-21/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
       "sha256": "22a8fe06ed65bbd6f5eb3c7c4fe9a0fb9b1cd1fac518a582a5663ed891a321c9",
       "bytes": 6144,
@@ -312,18 +322,18 @@
     },
     {
       "source": "currency-api",
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-20/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-23/v1/currencies/usd.min.json",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
-      "sha256": "26cfdaaf529939f24ef6a09b06cace37d84fa1cc262a64505fdd7a6f1b4ea7bc",
-      "bytes": 6141,
+      "sha256": "39313f4f56f2cec337e034b702db2727d193b05608fed3a8e83bd24e4a277960",
+      "bytes": 6142,
       "redistributable": false,
       "raw_ref": null
     },
     {
       "source": "currency-api",
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-19/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:47+00:00",
       "http_status": 200,
       "sha256": "8590f13b03b7f077333f30b4178f44c6b3d46588d6754203422e3b7e23de1d2d",
       "bytes": 6138,
@@ -332,28 +342,18 @@
     },
     {
       "source": "currency-api",
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-18/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-11-20/v1/currencies/usd.min.json",
+      "fetched_at_utc": "2026-12-13T15:58:48+00:00",
       "http_status": 200,
-      "sha256": "7f6faa5889058131911f984412315a47ba9e19be959a235b235ef58a0fc8c3af",
-      "bytes": 6148,
-      "redistributable": false,
-      "raw_ref": null
-    },
-    {
-      "source": "currency-api",
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-01/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:45+00:00",
-      "http_status": 200,
-      "sha256": "982d08582b241886e4e190558024c1fd8a0b516d1be376b9a925b38114b4e45b",
-      "bytes": 6137,
+      "sha256": "26cfdaaf529939f24ef6a09b06cace37d84fa1cc262a64505fdd7a6f1b4ea7bc",
+      "bytes": 6141,
       "redistributable": false,
       "raw_ref": null
     },
     {
       "source": "currency-api",
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-03/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:48+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:51+00:00",
       "http_status": null,
       "sha256": null,
       "bytes": 0,
@@ -364,10 +364,10 @@
     {
       "source": "currency-api",
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.min.json",
-      "fetched_at_utc": "2026-12-12T16:53:48+00:00",
+      "fetched_at_utc": "2026-12-13T15:58:51+00:00",
       "http_status": 200,
-      "sha256": "91192d6f4dfea508d0365608215aa04030a526ff2c5ed5f0160b110127b8b77d",
-      "bytes": 6125,
+      "sha256": "88f6d7d11bfa7d255127d5eb20217d8b36e0ed391a91150648f706d4f901bc6d",
+      "bytes": 6143,
       "redistributable": false,
       "raw_ref": null
     }
