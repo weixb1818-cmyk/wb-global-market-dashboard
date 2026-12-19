@@ -526,6 +526,31 @@
       "failed_sources": [],
       "failed_indicators": [],
       "trigger": "scheduled"
+    },
+    {
+      "run_id": "50461981391",
+      "trigger_type": "scheduled",
+      "started_at": "2026-12-19T07:51:43+00:00",
+      "completed_at": "2026-12-19T07:55:06+00:00",
+      "conclusion": "partial",
+      "script_started": true,
+      "snapshot_generated": true,
+      "commit_sha": "500adb4d761ab7916541f21465a4769f9088f279",
+      "planned_utc": "2026-12-19T02:17:00+00:00",
+      "delay_minutes": 334.7,
+      "delay_note": "定时运行：按当天 UTC 02:17 计划触发时间计算实际延迟",
+      "duration_seconds": 203.5,
+      "status": "partial",
+      "macro_state": "insufficient",
+      "failed_sources": [],
+      "failed_indicators": [
+        "dgs3mo",
+        "nasdaq100",
+        "t10y2y",
+        "t10y3m",
+        "us10y_real"
+      ],
+      "trigger": "scheduled"
     }
   ]
 }
