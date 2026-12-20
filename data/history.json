@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-19T16:55:06+09:00",
+  "updated_at": "2026-12-20T17:10:32+09:00",
   "series": {
     "dxy": [
       {
@@ -18603,6 +18603,11 @@
         "date": "2026-12-19",
         "value": 47236.92,
         "source": "CNBC:BTC="
+      },
+      {
+        "date": "2026-12-20",
+        "value": 46561.98,
+        "source": "CNBC:BTC="
       }
     ],
     "eth": [
@@ -18734,6 +18739,11 @@
       {
         "date": "2026-12-19",
         "value": 1575.1,
+        "source": "CNBC:ETH="
+      },
+      {
+        "date": "2026-12-20",
+        "value": 1551.21,
         "source": "CNBC:ETH="
       }
     ],
@@ -18997,6 +19007,11 @@
         "date": "2026-12-19",
         "value": 161.79542146,
         "source": "currency-api/jsDelivr"
+      },
+      {
+        "date": "2026-12-20",
+        "value": 161.76450193,
+        "source": "currency-api/jsDelivr"
       }
     ],
     "usdcnh": [
@@ -19258,6 +19273,11 @@
       {
         "date": "2026-12-19",
         "value": 6.71260064,
+        "source": "currency-api/jsDelivr"
+      },
+      {
+        "date": "2026-12-20",
+        "value": 6.71243739,
         "source": "currency-api/jsDelivr"
       }
     ]

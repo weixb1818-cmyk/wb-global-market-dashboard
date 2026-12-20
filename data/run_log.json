@@ -551,6 +551,38 @@
         "us10y_real"
       ],
       "trigger": "scheduled"
+    },
+    {
+      "run_id": "50599779364",
+      "trigger_type": "scheduled",
+      "started_at": "2026-12-20T08:05:24+00:00",
+      "completed_at": "2026-12-20T08:10:32+00:00",
+      "conclusion": "fail",
+      "script_started": true,
+      "snapshot_generated": true,
+      "commit_sha": "4a7ae70b142bea01e3b2024ec21fe819aa92de2a",
+      "planned_utc": "2026-12-20T02:17:00+00:00",
+      "delay_minutes": 348.4,
+      "delay_note": "定时运行：按当天 UTC 02:17 计划触发时间计算实际延迟",
+      "duration_seconds": 307.6,
+      "status": "fail",
+      "macro_state": "insufficient",
+      "failed_sources": [
+        "FRED"
+      ],
+      "failed_indicators": [
+        "dgs3mo",
+        "hy_oas",
+        "nasdaq100",
+        "sp500",
+        "t10y2y",
+        "t10y3m",
+        "us10y",
+        "us10y_real",
+        "us2y",
+        "vix"
+      ],
+      "trigger": "scheduled"
     }
   ]
 }
