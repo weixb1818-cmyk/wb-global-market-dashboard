@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-27T17:48:27+09:00",
+  "updated_at": "2026-12-28T18:46:22+09:00",
   "series": {
     "dxy": [
       {
@@ -121,6 +121,11 @@
       {
         "date": "2026-12-24",
         "value": 106.064,
+        "source": "CNBC:.DXY"
+      },
+      {
+        "date": "2026-12-28",
+        "value": 106.379,
         "source": "CNBC:.DXY"
       }
     ],
@@ -18282,6 +18287,11 @@
         "date": "2026-12-25",
         "value": 3651.5,
         "source": "CNBC:@GC.1"
+      },
+      {
+        "date": "2026-12-28",
+        "value": 3615.2,
+        "source": "CNBC:@GC.1"
       }
     ],
     "wti": [
@@ -18424,6 +18434,11 @@
         "date": "2026-12-25",
         "value": 80.63,
         "source": "CNBC:@CL.1"
+      },
+      {
+        "date": "2026-12-28",
+        "value": 81.21,
+        "source": "CNBC:@CL.1"
       }
     ],
     "copper": [
@@ -18565,6 +18580,11 @@
       {
         "date": "2026-12-25",
         "value": 5.5125,
+        "source": "CNBC:@HG.1"
+      },
+      {
+        "date": "2026-12-28",
+        "value": 5.4735,
         "source": "CNBC:@HG.1"
       }
     ],
@@ -18738,6 +18758,11 @@
         "date": "2026-12-27",
         "value": 49830.7,
         "source": "CNBC:BTC="
+      },
+      {
+        "date": "2026-12-28",
+        "value": 48318.51,
+        "source": "CNBC:BTC="
       }
     ],
     "eth": [
@@ -18909,6 +18934,11 @@
       {
         "date": "2026-12-27",
         "value": 1598.16,
+        "source": "CNBC:ETH="
+      },
+      {
+        "date": "2026-12-28",
+        "value": 1535.4,
         "source": "CNBC:ETH="
       }
     ],
@@ -19212,6 +19242,11 @@
         "date": "2026-12-27",
         "value": 161.91669312,
         "source": "currency-api/jsDelivr"
+      },
+      {
+        "date": "2026-12-28",
+        "value": 162.35469374,
+        "source": "currency-api/jsDelivr"
       }
     ],
     "usdcnh": [
@@ -19513,6 +19548,11 @@
       {
         "date": "2026-12-27",
         "value": 6.68110001,
+        "source": "currency-api/jsDelivr"
+      },
+      {
+        "date": "2026-12-28",
+        "value": 6.68710332,
         "source": "currency-api/jsDelivr"
       }
     ]
