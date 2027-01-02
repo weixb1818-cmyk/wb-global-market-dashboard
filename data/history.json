@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2027-01-01T18:44:22+09:00",
+  "updated_at": "2027-01-02T18:06:03+09:00",
   "series": {
     "dxy": [
       {
@@ -18322,6 +18322,11 @@
         "date": "2026-12-31",
         "value": 3588.9,
         "source": "CNBC:@GC.1"
+      },
+      {
+        "date": "2027-01-01",
+        "value": 3588.9,
+        "source": "CNBC:@GC.1"
       }
     ],
     "wti": [
@@ -18484,6 +18489,11 @@
         "date": "2026-12-31",
         "value": 80.64,
         "source": "CNBC:@CL.1"
+      },
+      {
+        "date": "2027-01-01",
+        "value": 80.64,
+        "source": "CNBC:@CL.1"
       }
     ],
     "copper": [
@@ -18644,6 +18654,11 @@
       },
       {
         "date": "2026-12-31",
+        "value": 6.026,
+        "source": "CNBC:@HG.1"
+      },
+      {
+        "date": "2027-01-01",
         "value": 6.026,
         "source": "CNBC:@HG.1"
       }
@@ -18843,6 +18858,11 @@
         "date": "2027-01-01",
         "value": 49462.04,
         "source": "CNBC:BTC="
+      },
+      {
+        "date": "2027-01-02",
+        "value": 46948.68,
+        "source": "CNBC:BTC="
       }
     ],
     "eth": [
@@ -19039,6 +19059,11 @@
       {
         "date": "2027-01-01",
         "value": 1607.3,
+        "source": "CNBC:ETH="
+      },
+      {
+        "date": "2027-01-02",
+        "value": 1525.65,
         "source": "CNBC:ETH="
       }
     ],
@@ -19367,6 +19392,11 @@
         "date": "2027-01-01",
         "value": 162.97884409,
         "source": "currency-api/jsDelivr"
+      },
+      {
+        "date": "2027-01-02",
+        "value": 162.98229104,
+        "source": "currency-api/jsDelivr"
       }
     ],
     "usdcnh": [
@@ -19693,6 +19723,11 @@
       {
         "date": "2027-01-01",
         "value": 6.66863591,
+        "source": "currency-api/jsDelivr"
+      },
+      {
+        "date": "2027-01-02",
+        "value": 6.66857509,
         "source": "currency-api/jsDelivr"
       }
     ]
